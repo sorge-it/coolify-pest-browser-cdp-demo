@@ -1,3 +1,47 @@
+# Technical demo of pest-plugin-browser-cdp
+
+> [!IMPORTANT]
+> **This is not the Coolify repository.** This fork is only a technical demo. It shows what
+> [pest-plugin-browser-cdp](https://github.com/sorge-it/pest-plugin-browser-cdp) can do with the
+> browser tests of a real project.
+>
+> Do not install Coolify from here: the project itself is at
+> **[coollabsio/coolify](https://github.com/coollabsio/coolify)**. This fork is not affiliated with Coolify or
+> endorsed by it.
+
+The demo runs the browser tests of Coolify twice: with
+[pest-plugin-browser](https://github.com/pestphp/pest-plugin-browser), and with
+pest-plugin-browser-cdp, which needs no Node and no Playwright. Each run shows which tests pass with
+each package, and the time, CPU and memory of both.
+
+- [The runs](https://github.com/sorge-it/coolify-pest-browser-cdp-demo/actions/workflows/browser-tests.yml)
+- [How it works, and how to run it yourself](.github/browser-tests/README.md)
+- [What the fork changes](https://github.com/sorge-it/coolify-pest-browser-cdp-demo/compare/077debbb7ba728a12332f3243424d8cc425e1121...pest-plugin-browser-cdp)
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+---
+
+<h1 align="center">↓ The original README of Coolify ↓</h1>
+
+---
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 
 <img src=".github/assets/og.png" alt="Coolify" width="100%" />
 
